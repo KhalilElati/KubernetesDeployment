@@ -1,1 +1,9 @@
-*/.terraform/*
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Node
+node_modules/
